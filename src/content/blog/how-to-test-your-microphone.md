@@ -134,7 +134,7 @@ Yes. A supported browser can record and play a test without an extra installatio
 
 ### Why does my mic work here but not in Zoom, Teams, or Discord?
 
-Each app can select a different input and have its own mute state, permission, or processing settings. Choose the tested device inside that app and use its own audio check where available.
+Each app can select a different input and have its own mute state, permission, or processing settings. Choose the tested device inside that app and use its own audio check where available. For Discord's mic test and settings such as input sensitivity and push to talk, see [how to test your mic on Discord](/blog/discord-mic-test).
 
 ### Does a moving microphone level mean my voice sounds good?
 

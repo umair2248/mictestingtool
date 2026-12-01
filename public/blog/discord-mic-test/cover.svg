@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="t">
+  <title id="t">Discord mic test: Voice and Video settings with the mic test level bar moving past the input sensitivity line</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#17193d"/></linearGradient>
+    <radialGradient id="glow" cx="0.75" cy="0.5" r="0.5"><stop offset="0" stop-color="#7c8cff" stop-opacity="0.25"/><stop offset="1" stop-color="#7c8cff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g font-family="-apple-system, Segoe UI, system-ui, Arial, sans-serif">
+    <rect width="1200" height="630" fill="url(#bg)"/>
+    <rect width="1200" height="630" fill="url(#glow)"/>
+    <text x="72" y="118" fill="#aab4ff" font-size="26" font-weight="600" letter-spacing="3">DISCORD MIC TEST</text>
+    <text x="72" y="196" fill="#ffffff" font-size="56" font-weight="700">Mic Works in</text>
+    <text x="72" y="264" fill="#ffffff" font-size="56" font-weight="700">the Test but Not</text>
+    <text x="72" y="332" fill="#ffffff" font-size="56" font-weight="700">in Calls? Fix It</text>
+    <text x="72" y="404" fill="#d3deee" font-size="24">Let's Check · Input sensitivity · Push to Talk</text>
+    <text x="72" y="442" fill="#d3deee" font-size="24">Plus fixes when Discord can't hear you</text>
+    <rect x="72" y="496" width="300" height="60" rx="30" fill="#7c8cff"/>
+    <text x="222" y="535" fill="#0b1020" font-size="24" font-weight="700" text-anchor="middle">mictestingtool.com</text>
+    <rect x="660" y="140" width="480" height="350" rx="18" fill="#1d2033" stroke="#5a6182" stroke-width="3"/>
+    <text x="692" y="190" fill="#ffffff" font-size="22" font-weight="700">Voice &amp; Video</text>
+    <text x="692" y="232" fill="#b8c2de" font-size="15" font-weight="700" letter-spacing="1">INPUT DEVICE</text>
+    <rect x="692" y="244" width="416" height="42" rx="6" fill="#121422"/>
+    <text x="710" y="271" fill="#ffffff" font-size="17">Headset Microphone (USB)</text>
+    <path d="M1080 260 l8 8 l8 -8" stroke="#b8c2de" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <text x="692" y="326" fill="#b8c2de" font-size="15" font-weight="700" letter-spacing="1">INPUT SENSITIVITY</text>
+    <rect x="692" y="342" width="416" height="18" rx="9" fill="#2a2e45"/>
+    <rect x="692" y="342" width="300" height="18" rx="9" fill="#2ec27e"/>
+    <rect x="900" y="334" width="4" height="34" fill="#f5c542"/>
+    <text x="902" y="390" fill="#f5c542" font-size="14" text-anchor="middle">threshold</text>
+    <rect x="692" y="420" width="150" height="44" rx="6" fill="#7c8cff"/>
+    <text x="767" y="448" fill="#0b1020" font-size="18" font-weight="700" text-anchor="middle">Let's Check</text>
+    <circle cx="1080" cy="110" r="38" fill="#2ec27e"/><path d="M1062 110 l12 12 l24 -26" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

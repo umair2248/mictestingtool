@@ -148,7 +148,7 @@ When the online test hears you but a call app does not, the app is using a diffe
 
 - **Zoom:** open **Settings > Audio**, choose your microphone under **Microphone** and click **Test Mic**.
 - **Microsoft Teams:** open **Settings > Devices** and select your microphone. Use **Make a test call** to hear a recording.
-- **Discord:** open **User Settings > Voice & Video**, choose your **Input Device**, and use **Let's Check**. Check that you are not muted or deafened, and that input mode (voice activity or push-to-talk) is what you expect.
+- **Discord:** open **User Settings > Voice & Video**, choose your **Input Device**, and use **Let's Check**. Check that you are not muted or deafened, and that input mode (voice activity or push-to-talk) is what you expect. If Discord's test works but people still can't hear you, see the [Discord mic test guide](/blog/discord-mic-test).
 - **Browser meetings (Google Meet and others):** click the icon to the left of the address bar and set **Microphone** to **Allow**. Then pick the mic in the meeting's audio settings. Google's guide to [using your camera and microphone in Chrome](https://support.google.com/chrome/answer/2693767?hl=en) explains the site permission screen.
 
 Also check whether the app has its own noise suppression turned up so high that it removes your voice, and whether the operating system's privacy settings allow desktop apps (see the Windows section above).
