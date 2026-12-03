@@ -174,7 +174,7 @@ The microphone works, but it does not sound right.
 - **Distorted or harsh:** lower the input volume or gain; the signal is clipping. Speak at a normal level instead of shouting.
 - **Crackling or static:** try another cable and USB port, avoid USB hubs, and move away from phone chargers and power bricks. For 3.5 mm plugs, clean the jack and push the plug fully in.
 - **Robotic or cutting out:** usually a Bluetooth or network problem. Move closer to the computer, disconnect other Bluetooth devices, or use a wired connection. In call apps, a weak internet connection can also sound like a broken mic.
-- **Background noise:** turn on noise suppression in the call app and move away from fans and keyboards.
+- **Background noise:** turn on noise suppression in the call app and move away from fans and keyboards. For the full set of fixes, see [how to stop your mic picking up background noise](/blog/mic-background-noise).
 
 ## When is the microphone actually broken?
 

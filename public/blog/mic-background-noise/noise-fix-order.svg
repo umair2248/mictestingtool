@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t">
+  <title id="t">How to stop your mic picking up background noise: move the mic closer, lower the gain and boost, turn on noise suppression, use a noise gate or push to talk, aim the mic away from noise, and treat the room</title>
+  <g font-family="-apple-system, Segoe UI, system-ui, Arial, sans-serif">
+    <rect width="1200" height="675" fill="#16182a"/>
+    <text x="600" y="62" fill="#ffffff" font-size="32" font-weight="700" text-anchor="middle">Mic picking up background noise?</text>
+    <text x="600" y="98" fill="#8a91ad" font-size="18" text-anchor="middle">Fix it in this order. Run the mic test again after each step.</text>
+    <g font-size="19" text-anchor="middle">
+      <rect x="60" y="140" width="330" height="200" rx="16" fill="#1d2033" stroke="#2ec27e" stroke-width="2"/>
+      <circle cx="225" cy="186" r="22" fill="#2ec27e"/><text x="225" y="193" fill="#0b1020" font-weight="700">1</text>
+      <text x="225" y="240" fill="#ffffff" font-weight="700">Closer mic, lower gain</text><text x="225" y="270" fill="#b8c2de" font-size="16">10 to 20 cm from your mouth,</text><text x="225" y="292" fill="#b8c2de" font-size="16">Microphone Boost at 0 dB</text>
+      <rect x="435" y="140" width="330" height="200" rx="16" fill="#1d2033" stroke="#2ec27e" stroke-width="2"/>
+      <circle cx="600" cy="186" r="22" fill="#2ec27e"/><text x="600" y="193" fill="#0b1020" font-weight="700">2</text>
+      <text x="600" y="240" fill="#ffffff" font-weight="700">Noise suppression</text><text x="600" y="270" fill="#b8c2de" font-size="16">In your call app, or Voice</text><text x="600" y="292" fill="#b8c2de" font-size="16">Isolation. Use one place only</text>
+      <rect x="810" y="140" width="330" height="200" rx="16" fill="#1d2033" stroke="#2ec27e" stroke-width="2"/>
+      <circle cx="975" cy="186" r="22" fill="#2ec27e"/><text x="975" y="193" fill="#0b1020" font-weight="700">3</text>
+      <text x="975" y="240" fill="#ffffff" font-weight="700">Gate or push to talk</text><text x="975" y="270" fill="#b8c2de" font-size="16">Keep the mic silent</text><text x="975" y="292" fill="#b8c2de" font-size="16">when you are not talking</text>
+      <rect x="60" y="380" width="330" height="200" rx="16" fill="#1d2033" stroke="#f5c542" stroke-width="2"/>
+      <circle cx="225" cy="426" r="22" fill="#f5c542"/><text x="225" y="433" fill="#0b1020" font-weight="700">4</text>
+      <text x="225" y="480" fill="#ffffff" font-weight="700">Aim away from noise</text><text x="225" y="510" fill="#b8c2de" font-size="16">Front at your mouth, back at</text><text x="225" y="532" fill="#b8c2de" font-size="16">the PC, fan and window</text>
+      <rect x="435" y="380" width="330" height="200" rx="16" fill="#1d2033" stroke="#f5c542" stroke-width="2"/>
+      <circle cx="600" cy="426" r="22" fill="#f5c542"/><text x="600" y="433" fill="#0b1020" font-weight="700">5</text>
+      <text x="600" y="480" fill="#ffffff" font-weight="700">Quieter room</text><text x="600" y="510" fill="#b8c2de" font-size="16">Fans off, windows shut,</text><text x="600" y="532" fill="#b8c2de" font-size="16">soft furnishings for echo</text>
+      <rect x="810" y="380" width="330" height="200" rx="16" fill="#1d2033" stroke="#f5a65b" stroke-width="2"/>
+      <circle cx="975" cy="426" r="22" fill="#f5a65b"/><text x="975" y="433" fill="#0b1020" font-weight="700">6</text>
+      <text x="975" y="480" fill="#ffffff" font-weight="700">Hum or hiss?</text><text x="975" y="510" fill="#b8c2de" font-size="16">That's the cable, port or gain,</text><text x="975" y="532" fill="#b8c2de" font-size="16">not the room</text>
+    </g>
+    <text x="600" y="630" fill="#8a91ad" font-size="17" text-anchor="middle">Measure the room first with the noise meter, then compare before and after.</text>
+  </g>
+</svg>

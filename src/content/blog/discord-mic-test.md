@@ -121,6 +121,8 @@ When the mic works but people say you sound bad, these changes help most:
 - **Pumping volume or background noise coming and going:** turn off **Automatic Gain Control** and test again.
 - **Keyboard clicks getting through:** use **Push to Talk**, or keep noise suppression on.
 
+For more ways to cut fan, keyboard and room noise, see [how to stop your mic picking up background noise](/blog/mic-background-noise).
+
 ## Frequently asked questions
 
 ### How do I do a mic test on Discord?
