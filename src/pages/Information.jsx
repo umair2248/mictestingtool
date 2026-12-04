@@ -11,7 +11,18 @@ const content = {
       <h2>Measurement limitations</h2><p>The tool provides a relative input meter, browser audio information, recording, and playback. It does not measure calibrated sound pressure or end-to-end latency, and is not a substitute for professional or safety-critical audio measurement equipment.</p>
       <h2>Availability and your recordings</h2><p>Browser and device compatibility varies. We cannot guarantee uninterrupted availability or that the tester will identify every hardware problem. You are responsible for keeping copies of recordings you choose to download.</p>
       <h2>Accounts and articles</h2><p>Keep your account credentials private. Article publishing is restricted to authorized administrators. Do not upload content you do not have permission to publish.</p>
-      <h2>Questions</h2><p>For help with these terms or the service, email {email}.</p>
+      <h2>Acceptable use</h2><p>When you use Mic Testing Tool, you agree not to:</p>
+      <ul>
+        <li>record or monitor another person without their knowledge and consent, or in a way that breaks the law where you live;</li>
+        <li>try to break, overload, scrape at scale or bypass the security of the website or its hosting;</li>
+        <li>use automated scripts or bots to load pages or click on ads;</li>
+        <li>copy the site’s articles, illustrations or code and present them as your own.</li>
+      </ul>
+      <h2>Our content</h2><p>The guides, illustrations, page design and tool code on this website are owned by Mic Testing Tool unless stated otherwise. You may link to any page and quote short passages with a link back to the source. Please ask before republishing full articles or images.</p>
+      <h2>Ads and links to other websites</h2><p>The site is free because it shows ads from Google AdSense. Ads and outside links lead to websites we do not control, and we are not responsible for their content, products or privacy practices. Read our <Link to="/cookie-policy">cookie policy</Link> to learn how advertising cookies work.</p>
+      <h2>No warranty</h2><p>The tools and guides are provided “as is”, without warranties of any kind. Results depend on your browser, operating system, drivers and hardware. See the <Link to="/disclaimer">disclaimer</Link> for the limits of our measurements and advice. To the extent the law allows, we are not liable for loss or damage arising from use of the website.</p>
+      <h2>Changes to these terms</h2><p>We may update these terms when we add tools or change how the site works. The current version is always on this page. Continuing to use the site after a change means you accept the updated terms.</p>
+      <h2>Questions</h2><p>For help with these terms or the service, email {email} or use the <Link to="/contact">contact page</Link>.</p>
     </>,
   },
   '/security': {
@@ -20,7 +31,16 @@ const content = {
     body: <>
       <h2>Microphone permissions</h2><p>The tester requests access only when you start a test. Your browser controls this permission, and you can revoke it in site settings. Stop the test to release the microphone.</p>
       <h2>Local audio processing</h2><p>Test audio is recorded and played back in your browser. The microphone tester does not upload recordings. Downloaded files remain on your device; take care when sharing them.</p>
-      <h2>Account safety</h2><p>Account sign-in uses Supabase authentication. Use a unique password and sign out on shared devices. Never send passwords or authentication codes in a support message.</p>
+      <h2>Camera tests</h2><p>The <Link to="/webcam-test">webcam test</Link> works the same way. Video is shown only on your screen and is not sent to our servers. Your browser shows an indicator, and many laptops light an LED, while the camera is in use. Stopping the test or closing the tab turns the camera off.</p>
+      <h2>How to check and revoke permissions</h2><ul>
+        <li><strong>Chrome and Edge:</strong> click the icon to the left of the address bar, open Site settings, and set Microphone or Camera to Ask or Block.</li>
+        <li><strong>Firefox:</strong> click the permissions icon in the address bar and remove the saved permission.</li>
+        <li><strong>Safari on Mac:</strong> open Safari → Settings → Websites, then choose Microphone or Camera.</li>
+        <li><strong>iPhone and Android:</strong> check both the browser’s site settings and the phone’s app permissions for the browser.</li>
+      </ul>
+      <h2>Secure connection</h2><p>Every page is served over HTTPS. Browsers only allow microphone and camera access on secure pages, so a padlock in the address bar is also a sign the tester can work. If you see a certificate warning, do not continue; contact us instead.</p>
+      <h2>Account safety</h2><p>Account sign-in uses Supabase authentication. Use a unique password and sign out on shared devices. Never send passwords or authentication codes in a support message. We will never ask for your password by email.</p>
+      <h2>Ads and third parties</h2><p>Ads are served by Google AdSense and shown in separate frames. The testers never send your recordings or camera video to advertisers or anyone else. The <Link to="/cookie-policy">cookie policy</Link> explains the cookies Google may set.</p>
       <h2>Report a concern</h2><p>Email {email} with the affected URL and steps to reproduce the issue. Do not include other people’s private data or recordings.</p>
     </>,
   },

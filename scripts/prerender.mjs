@@ -26,14 +26,15 @@ function routeAssets(path) {
   return [...tags].join('\n');
 }
 const paths = [...routes(), '/404'];
-const noAdPaths = new Set(['/login', '/signup', '/admin/editor', '/404']);
+// Contact and legal pages carry no ads, so ads sit only beside real content.
+const noAdPaths = new Set(['/login', '/signup', '/admin/editor', '/404', '/contact', '/privacy', '/terms', '/security', '/cookie-policy', '/disclaimer']);
 for (const path of paths) {
   const markup = await render(path);
   // React 19 hoists metadata during server rendering. Place it in the document
   // head, where hydrateRoot can reuse it on first load and update it on navigation.
   const tags = [];
   const body = markup.replace(/<title>[\s\S]*?<\/title>|<meta\b[^>]*\/?>|<link\b[^>]*\/?>/g, tag => { tags.push(tag); return ''; });
-  // AdSense policy: no ads on login, admin or error pages.
+  // AdSense policy: no ads on login, admin, error, contact or legal pages.
   const pageTemplate = noAdPaths.has(path) ? template.replace(/\s*<script\b[^>]*adsbygoogle\.js[^>]*><\/script>/g, '') : template;
   const html = pageTemplate.replace(/<html\b[^>]*>/, `<html lang="${getPageLanguage(path)}" dir="ltr">`).replace('<!--seo-head-->', `${tags.join('\n')}\n${routeAssets(path)}`).replace('<div id="root"></div>', `<div id="root" data-prerendered="true">${body}</div>`);
   if (!html.includes('<h1') || html.includes('<!--seo-head-->')) throw new Error(`Incomplete prerender: ${path}`);
