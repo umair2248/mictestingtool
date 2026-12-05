@@ -151,4 +151,4 @@ No, the phone app has no **Let's Check** button. Join a voice channel and watch 
 
 ## Check the rest of your setup
 
-If you can't hear other people on Discord, run the [speaker and headphone test](/speaker-test) and see [how to fix headphones that are not working](/blog/headphones-not-working). Testing on a console? Read the [Xbox mic test guide](/blog/xbox-mic-test). For a full walk-through on any device, see [how to test your microphone](/blog/how-to-test-your-microphone).
+If you can't hear other people on Discord, run the [speaker and headphone test](/speaker-test) and see [how to fix headphones that are not working](/blog/headphones-not-working). Testing on a console? Read the [Xbox mic test guide](/blog/xbox-mic-test). Joining a work call? See the [Zoom mic test guide](/blog/zoom-mic-test). For a full walk-through on any device, see [how to test your microphone](/blog/how-to-test-your-microphone).

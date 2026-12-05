@@ -30,6 +30,7 @@ try {
     'mac-microphone-test': { modified: '2026-11-28', sources: ['support.apple.com'] },
     'discord-mic-test': { modified: '2026-12-01', sources: ['support.discord.com'] },
     'mic-background-noise': { modified: '2026-12-03', sources: ['support.microsoft.com','support.apple.com','support.discord.com'] },
+    'zoom-mic-test': { modified: '2026-12-05', sources: ['support.zoom.com'] },
   };
   for (const [slug, expected] of Object.entries(articles)) {
   const path = `/blog/${slug}`;

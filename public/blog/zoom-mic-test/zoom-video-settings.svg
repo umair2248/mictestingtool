@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t">
+  <title id="t">Zoom Video settings: camera drop-down, live camera preview, and options for HD, mirror my video and adjust for low light</title>
+  <g font-family="-apple-system, Segoe UI, system-ui, Arial, sans-serif">
+    <rect width="1200" height="675" fill="#f5f7fb"/>
+    <rect x="0" y="0" width="260" height="675" fill="#e8ecf4"/>
+    <text x="40" y="70" fill="#1a2233" font-size="24" font-weight="700">Settings</text>
+    <text x="40" y="122" fill="#4a5570" font-size="19">General</text>
+    <rect x="26" y="140" width="210" height="40" rx="8" fill="#d4e2ff"/>
+    <text x="40" y="167" fill="#0b5cff" font-size="19" font-weight="700">Video</text>
+    <text x="40" y="212" fill="#4a5570" font-size="19">Audio</text>
+    <text x="40" y="254" fill="#4a5570" font-size="19">Share screen</text>
+    <text x="40" y="296" fill="#4a5570" font-size="19">Background</text>
+    <rect x="310" y="50" width="560" height="315" rx="12" fill="#22314f"/>
+    <circle cx="590" cy="170" r="58" fill="#9cc0ff"/><path d="M470 365 q120 -150 240 0 z" fill="#9cc0ff"/>
+    <rect x="320" y="60" width="132" height="30" rx="6" fill="#0b1020" fill-opacity="0.6"/>
+    <circle cx="338" cy="75" r="6" fill="#2ea043"/><text x="352" y="81" fill="#ffffff" font-size="15">Live preview</text>
+    <text x="310" y="414" fill="#1a2233" font-size="17" font-weight="700">Camera</text>
+    <rect x="400" y="390" width="470" height="40" rx="8" fill="#ffffff" stroke="#0b5cff" stroke-width="2"/>
+    <text x="416" y="416" fill="#1a2233" font-size="17">HD Webcam (USB)</text>
+    <path d="M840 406 l8 8 l8 -8" stroke="#4a5570" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <g font-size="17" fill="#1a2233">
+      <rect x="310" y="462" width="22" height="22" rx="4" fill="#0b5cff"/><path d="M315 473 l5 5 l8 -10" stroke="#fff" stroke-width="3" fill="none"/>
+      <text x="346" y="480">HD</text>
+      <rect x="310" y="502" width="22" height="22" rx="4" fill="#0b5cff"/><path d="M315 513 l5 5 l8 -10" stroke="#fff" stroke-width="3" fill="none"/>
+      <text x="346" y="520">Mirror my video</text>
+      <rect x="310" y="542" width="22" height="22" rx="4" fill="#ffffff" stroke="#b9c3d6" stroke-width="2"/>
+      <text x="346" y="560">Adjust for low light</text>
+      <rect x="310" y="582" width="22" height="22" rx="4" fill="#ffffff" stroke="#b9c3d6" stroke-width="2"/>
+      <text x="346" y="600">Always show video preview dialog when joining a video meeting</text>
+    </g>
+    <rect x="910" y="50" width="250" height="315" rx="14" fill="#ffffff" stroke="#2ea043" stroke-width="2"/>
+    <text x="1035" y="92" fill="#1a2233" font-size="19" font-weight="700" text-anchor="middle">Camera test</text>
+    <text x="932" y="134" fill="#2ea043" font-size="16" font-weight="700">You see yourself move</text>
+    <text x="932" y="158" fill="#4a5570" font-size="15">The camera works in Zoom.</text>
+    <text x="932" y="204" fill="#d1242f" font-size="16" font-weight="700">Black or frozen preview</text>
+    <text x="932" y="228" fill="#4a5570" font-size="15">Check the shutter, the</text>
+    <text x="932" y="250" fill="#4a5570" font-size="15">camera choice, permissions</text>
+    <text x="932" y="272" fill="#4a5570" font-size="15">and other apps using it.</text>
+  </g>
+</svg>

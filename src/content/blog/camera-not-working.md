@@ -174,4 +174,4 @@ An update can leave the Camera app in a bad state. Restart the phone, clear the 
 
 ## Check the rest of your setup
 
-Before your next video call, run the [webcam test](/webcam-test) and the [online microphone test](/#microphone-test) so you know both work. If the call itself is in Teams, see [how to test your mic and camera in Microsoft Teams](/blog/microsoft-teams-mic-camera-test). And if people can see you but not hear you, read [why your iPhone microphone is not working](/blog/iphone-microphone-not-working) or [how to fix a microphone that's not working](/blog/microphone-not-working).
+Before your next video call, run the [webcam test](/webcam-test) and the [online microphone test](/#microphone-test) so you know both work. If the call itself is in Teams, see [how to test your mic and camera in Microsoft Teams](/blog/microsoft-teams-mic-camera-test). For Zoom, use the [Zoom mic and camera test](/blog/zoom-mic-test). And if people can see you but not hear you, read [why your iPhone microphone is not working](/blog/iphone-microphone-not-working) or [how to fix a microphone that's not working](/blog/microphone-not-working).

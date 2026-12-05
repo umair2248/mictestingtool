@@ -159,4 +159,4 @@ The button is only in the Teams desktop app, and some organizations turn it off.
 
 ### Can I test my mic and camera for Teams online?
 
-Yes. The [online microphone test](/#microphone-test) and [webcam test](/webcam-test) run in your browser and nothing is uploaded. If they work but Teams does not, the problem is in Teams settings or permissions. For a full walkthrough, read [how to test your microphone](/blog/how-to-test-your-microphone).
+Yes. The [online microphone test](/#microphone-test) and [webcam test](/webcam-test) run in your browser and nothing is uploaded. If they work but Teams does not, the problem is in Teams settings or permissions. For a full walkthrough, read [how to test your microphone](/blog/how-to-test-your-microphone). Using Zoom as well? See [how to test your mic and camera on Zoom](/blog/zoom-mic-test).

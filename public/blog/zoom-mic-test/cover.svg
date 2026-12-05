@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="t">
+  <title id="t">Zoom mic test: Zoom Audio settings with Test Speaker and Test Mic buttons and a moving input level bar, next to a camera preview</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#0f2140"/></linearGradient>
+    <radialGradient id="glow" cx="0.75" cy="0.5" r="0.5"><stop offset="0" stop-color="#4d8dff" stop-opacity="0.25"/><stop offset="1" stop-color="#4d8dff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g font-family="-apple-system, Segoe UI, system-ui, Arial, sans-serif">
+    <rect width="1200" height="630" fill="url(#bg)"/>
+    <rect width="1200" height="630" fill="url(#glow)"/>
+    <text x="72" y="118" fill="#9cc0ff" font-size="26" font-weight="600" letter-spacing="3">ZOOM MIC TEST</text>
+    <text x="72" y="196" fill="#ffffff" font-size="56" font-weight="700">How to Test Your</text>
+    <text x="72" y="264" fill="#ffffff" font-size="56" font-weight="700">Mic and Camera</text>
+    <text x="72" y="332" fill="#ffffff" font-size="56" font-weight="700">on Zoom</text>
+    <text x="72" y="404" fill="#d3deee" font-size="24">Test Mic · Test Speaker · Video preview</text>
+    <text x="72" y="442" fill="#d3deee" font-size="24">Plus 8 fixes when Zoom can't hear you</text>
+    <rect x="72" y="496" width="300" height="60" rx="30" fill="#4d8dff"/>
+    <text x="222" y="535" fill="#0b1020" font-size="24" font-weight="700" text-anchor="middle">mictestingtool.com</text>
+    <rect x="660" y="120" width="480" height="390" rx="18" fill="#1b2233" stroke="#56627f" stroke-width="3"/>
+    <text x="692" y="170" fill="#ffffff" font-size="22" font-weight="700">Settings · Audio</text>
+    <text x="692" y="212" fill="#b8c2de" font-size="15" font-weight="700" letter-spacing="1">MICROPHONE</text>
+    <rect x="692" y="224" width="280" height="42" rx="6" fill="#111725"/>
+    <text x="710" y="251" fill="#ffffff" font-size="17">Headset Microphone</text>
+    <rect x="986" y="224" width="122" height="42" rx="6" fill="#4d8dff"/>
+    <text x="1047" y="251" fill="#0b1020" font-size="17" font-weight="700" text-anchor="middle">Test Mic</text>
+    <text x="692" y="300" fill="#b8c2de" font-size="15">Input Level</text>
+    <g fill="#2ec27e"><rect x="692" y="312" width="16" height="16" rx="3"/><rect x="714" y="312" width="16" height="16" rx="3"/><rect x="736" y="312" width="16" height="16" rx="3"/><rect x="758" y="312" width="16" height="16" rx="3"/><rect x="780" y="312" width="16" height="16" rx="3"/><rect x="802" y="312" width="16" height="16" rx="3"/><rect x="824" y="312" width="16" height="16" rx="3"/></g>
+    <g fill="#2a3248"><rect x="846" y="312" width="16" height="16" rx="3"/><rect x="868" y="312" width="16" height="16" rx="3"/><rect x="890" y="312" width="16" height="16" rx="3"/><rect x="912" y="312" width="16" height="16" rx="3"/><rect x="934" y="312" width="16" height="16" rx="3"/></g>
+    <text x="692" y="372" fill="#b8c2de" font-size="15" font-weight="700" letter-spacing="1">CAMERA PREVIEW</text>
+    <rect x="692" y="384" width="200" height="106" rx="8" fill="#2a3a5c"/>
+    <circle cx="792" cy="424" r="20" fill="#9cc0ff"/><path d="M752 490 q40 -50 80 0 z" fill="#9cc0ff"/>
+    <circle cx="1080" cy="100" r="38" fill="#2ec27e"/><path d="M1062 100 l12 12 l24 -26" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="t">
+  <title id="t">Microphone not working on Zoom: fix order from unmute and Join Audio, to choosing the mic, permissions, closing other apps, restarting and updating Zoom</title>
+  <g font-family="-apple-system, Segoe UI, system-ui, Arial, sans-serif">
+    <rect width="1200" height="560" fill="#0f1729"/>
+    <text x="600" y="66" fill="#ffffff" font-size="30" font-weight="700" text-anchor="middle">Microphone not working on Zoom? Fix it in this order</text>
+    <g font-size="19">
+      <rect x="60" y="110" width="250" height="150" rx="14" fill="#1b2a47" stroke="#4d8dff" stroke-width="2"/>
+      <text x="185" y="150" fill="#9cc0ff" font-size="34" font-weight="700" text-anchor="middle">1</text>
+      <text x="185" y="194" fill="#ffffff" text-anchor="middle" font-weight="700">Join Audio</text>
+      <text x="185" y="222" fill="#d3deee" text-anchor="middle">and unmute</text>
+      <rect x="340" y="110" width="250" height="150" rx="14" fill="#1b2a47" stroke="#4d8dff" stroke-width="2"/>
+      <text x="465" y="150" fill="#9cc0ff" font-size="34" font-weight="700" text-anchor="middle">2</text>
+      <text x="465" y="194" fill="#ffffff" text-anchor="middle" font-weight="700">Pick the mic</text>
+      <text x="465" y="222" fill="#d3deee" text-anchor="middle">by name</text>
+      <rect x="620" y="110" width="250" height="150" rx="14" fill="#1b2a47" stroke="#4d8dff" stroke-width="2"/>
+      <text x="745" y="150" fill="#9cc0ff" font-size="34" font-weight="700" text-anchor="middle">3</text>
+      <text x="745" y="194" fill="#ffffff" text-anchor="middle" font-weight="700">Device mute</text>
+      <text x="745" y="222" fill="#d3deee" text-anchor="middle">switch or button</text>
+      <rect x="900" y="110" width="250" height="150" rx="14" fill="#1b2a47" stroke="#4d8dff" stroke-width="2"/>
+      <text x="1025" y="150" fill="#9cc0ff" font-size="34" font-weight="700" text-anchor="middle">4</text>
+      <text x="1025" y="194" fill="#ffffff" text-anchor="middle" font-weight="700">Allow Zoom</text>
+      <text x="1025" y="222" fill="#d3deee" text-anchor="middle">mic and camera access</text>
+      <rect x="60" y="300" width="250" height="150" rx="14" fill="#1b2233" stroke="#56627f" stroke-width="2"/>
+      <text x="185" y="340" fill="#b8c2de" font-size="34" font-weight="700" text-anchor="middle">5</text>
+      <text x="185" y="384" fill="#ffffff" text-anchor="middle" font-weight="700">Close other apps</text>
+      <text x="185" y="412" fill="#d3deee" text-anchor="middle">Teams, Discord, OBS</text>
+      <rect x="340" y="300" width="250" height="150" rx="14" fill="#1b2233" stroke="#56627f" stroke-width="2"/>
+      <text x="465" y="340" fill="#b8c2de" font-size="34" font-weight="700" text-anchor="middle">6</text>
+      <text x="465" y="384" fill="#ffffff" text-anchor="middle" font-weight="700">System input</text>
+      <text x="465" y="412" fill="#d3deee" text-anchor="middle">level not at zero</text>
+      <rect x="620" y="300" width="250" height="150" rx="14" fill="#1b2233" stroke="#56627f" stroke-width="2"/>
+      <text x="745" y="340" fill="#b8c2de" font-size="34" font-weight="700" text-anchor="middle">7</text>
+      <text x="745" y="384" fill="#ffffff" text-anchor="middle" font-weight="700">Restart Zoom</text>
+      <text x="745" y="412" fill="#d3deee" text-anchor="middle">and update it</text>
+      <rect x="900" y="300" width="250" height="150" rx="14" fill="#1b2233" stroke="#56627f" stroke-width="2"/>
+      <text x="1025" y="340" fill="#b8c2de" font-size="34" font-weight="700" text-anchor="middle">8</text>
+      <text x="1025" y="384" fill="#ffffff" text-anchor="middle" font-weight="700">Restart computer</text>
+      <text x="1025" y="412" fill="#d3deee" text-anchor="middle">try another USB port</text>
+    </g>
+    <text x="600" y="510" fill="#9cc0ff" font-size="19" text-anchor="middle">Run the Zoom mic test again after each step. Most problems end in steps 1 to 4.</text>
+  </g>
+</svg>

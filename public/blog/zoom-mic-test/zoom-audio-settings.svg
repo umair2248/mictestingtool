@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t">
+  <title id="t">Zoom Audio settings: speaker and microphone selected, Test Speaker and Test Mic buttons, and an input level bar moving while you speak</title>
+  <g font-family="-apple-system, Segoe UI, system-ui, Arial, sans-serif">
+    <rect width="1200" height="675" fill="#f5f7fb"/>
+    <rect x="0" y="0" width="260" height="675" fill="#e8ecf4"/>
+    <text x="40" y="70" fill="#1a2233" font-size="24" font-weight="700">Settings</text>
+    <text x="40" y="122" fill="#4a5570" font-size="19">General</text>
+    <text x="40" y="164" fill="#4a5570" font-size="19">Video</text>
+    <rect x="26" y="182" width="210" height="40" rx="8" fill="#d4e2ff"/>
+    <text x="40" y="209" fill="#0b5cff" font-size="19" font-weight="700">Audio</text>
+    <text x="40" y="254" fill="#4a5570" font-size="19">Share screen</text>
+    <text x="40" y="296" fill="#4a5570" font-size="19">Background</text>
+    <text x="310" y="86" fill="#1a2233" font-size="17" font-weight="700">Speaker</text>
+    <rect x="420" y="62" width="160" height="40" rx="8" fill="#ffffff" stroke="#b9c3d6" stroke-width="2"/>
+    <text x="500" y="88" fill="#1a2233" font-size="17" text-anchor="middle">Test Speaker</text>
+    <rect x="600" y="62" width="330" height="40" rx="8" fill="#ffffff" stroke="#b9c3d6" stroke-width="2"/>
+    <text x="616" y="88" fill="#1a2233" font-size="17">Headphones (USB Headset)</text>
+    <text x="310" y="150" fill="#4a5570" font-size="16">Output Level</text>
+    <rect x="420" y="138" width="510" height="12" rx="6" fill="#dfe5ef"/>
+    <text x="310" y="230" fill="#1a2233" font-size="17" font-weight="700">Microphone</text>
+    <rect x="420" y="206" width="160" height="40" rx="8" fill="#0b5cff"/>
+    <text x="500" y="232" fill="#ffffff" font-size="17" font-weight="700" text-anchor="middle">Test Mic</text>
+    <rect x="600" y="206" width="330" height="40" rx="8" fill="#ffffff" stroke="#0b5cff" stroke-width="2"/>
+    <text x="616" y="232" fill="#1a2233" font-size="17">Microphone (USB Headset)</text>
+    <path d="M900 222 l8 8 l8 -8" stroke="#4a5570" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <text x="310" y="292" fill="#4a5570" font-size="16">Input Level</text>
+    <g fill="#2ea043"><rect x="420" y="278" width="20" height="18" rx="3"/><rect x="446" y="278" width="20" height="18" rx="3"/><rect x="472" y="278" width="20" height="18" rx="3"/><rect x="498" y="278" width="20" height="18" rx="3"/><rect x="524" y="278" width="20" height="18" rx="3"/><rect x="550" y="278" width="20" height="18" rx="3"/><rect x="576" y="278" width="20" height="18" rx="3"/><rect x="602" y="278" width="20" height="18" rx="3"/></g>
+    <g fill="#dfe5ef"><rect x="628" y="278" width="20" height="18" rx="3"/><rect x="654" y="278" width="20" height="18" rx="3"/><rect x="680" y="278" width="20" height="18" rx="3"/><rect x="706" y="278" width="20" height="18" rx="3"/><rect x="732" y="278" width="20" height="18" rx="3"/></g>
+    <text x="310" y="346" fill="#4a5570" font-size="16">Volume</text>
+    <rect x="420" y="336" width="510" height="8" rx="4" fill="#dfe5ef"/><rect x="420" y="336" width="320" height="8" rx="4" fill="#0b5cff"/><circle cx="740" cy="340" r="12" fill="#ffffff" stroke="#0b5cff" stroke-width="3"/>
+    <rect x="420" y="378" width="22" height="22" rx="4" fill="#ffffff" stroke="#b9c3d6" stroke-width="2"/>
+    <text x="456" y="396" fill="#1a2233" font-size="17">Automatically adjust microphone volume</text>
+    <text x="310" y="452" fill="#1a2233" font-size="17" font-weight="700">Audio profile</text>
+    <text x="420" y="452" fill="#4a5570" font-size="17">Background noise suppression: Auto / Low / Medium / High</text>
+    <rect x="310" y="500" width="840" height="140" rx="14" fill="#ffffff" stroke="#2ea043" stroke-width="2"/>
+    <text x="338" y="540" fill="#1a2233" font-size="20" font-weight="700">What the Zoom mic test tells you</text>
+    <text x="338" y="578" fill="#2ea043" font-size="17" font-weight="700">Bar moves + playback heard:</text>
+    <text x="580" y="578" fill="#4a5570" font-size="17">Zoom hears the mic. Check meeting audio next.</text>
+    <text x="338" y="614" fill="#d1242f" font-size="17" font-weight="700">Bar doesn't move:</text>
+    <text x="500" y="614" fill="#4a5570" font-size="17">wrong mic selected, or Zoom isn't allowed to use it.</text>
+  </g>
+</svg>

@@ -142,7 +142,7 @@ If none of that helps, see [how to fix a microphone that's not working](/blog/mi
 
 ## Check the result
 
-Go back to the [online mic test](/#microphone-test) and repeat the "before" check. The level should barely move when you're silent, and your voice should be clearly louder. Then test in the app you really use, because its own noise suppression only works there: Discord's **Let's Check**, a Teams test call or Zoom's **Test Mic**.
+Go back to the [online mic test](/#microphone-test) and repeat the "before" check. The level should barely move when you're silent, and your voice should be clearly louder. Then test in the app you really use, because its own noise suppression only works there: Discord's **Let's Check**, a Teams test call or Zoom's **Test Mic** (see our [Zoom mic test guide](/blog/zoom-mic-test)).
 
 ## Frequently asked questions
 
