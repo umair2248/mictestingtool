@@ -173,4 +173,4 @@ Yes. Current iPhones have a bottom mic, a front mic near the earpiece and a rear
 
 ## Still stuck?
 
-If your iPhone checks out but a headset, USB mic or computer is the problem, our full guide to [fixing a microphone that is not working](/blog/microphone-not-working) covers Windows, Mac and Android as well. For a step-by-step look at testing on any device, read [how to test your microphone](/blog/how-to-test-your-microphone).
+If your iPhone checks out but a headset, USB mic or computer is the problem, our full guide to [fixing a microphone that is not working](/blog/microphone-not-working) covers Windows, Mac and Android as well. Using an iPad? Follow the [iPad mic test guide](/blog/ipad-mic-test). For a step-by-step look at testing on any device, read [how to test your microphone](/blog/how-to-test-your-microphone).

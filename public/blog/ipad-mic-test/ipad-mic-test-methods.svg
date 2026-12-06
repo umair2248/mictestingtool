@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="t">
+  <title id="t">iPad mic test methods: back camera video, front camera video, Voice Memos recording, and the online mic test in Safari, with what each one checks</title>
+  <g font-family="-apple-system, Segoe UI, system-ui, Arial, sans-serif">
+    <rect width="1200" height="600" fill="#f5f7fb"/>
+    <text x="600" y="66" fill="#1a2233" font-size="30" font-weight="700" text-anchor="middle">Four ways to test the mic on your iPad</text>
+    <g font-size="19">
+      <rect x="50" y="110" width="255" height="330" rx="16" fill="#ffffff" stroke="#b9c3d6" stroke-width="2"/>
+      <circle cx="177" cy="180" r="40" fill="#d4e2ff"/><rect x="155" y="166" width="34" height="28" rx="5" fill="#0b5cff"/><path d="M189 174 l14 -8 v28 l-14 -8 z" fill="#0b5cff"/>
+      <text x="177" y="262" fill="#1a2233" text-anchor="middle" font-weight="700">Back camera video</text>
+      <text x="177" y="296" fill="#4a5570" text-anchor="middle" font-size="17">Camera app &gt; Video</text>
+      <text x="177" y="350" fill="#0b5cff" text-anchor="middle" font-size="17" font-weight="700">Checks:</text>
+      <text x="177" y="378" fill="#4a5570" text-anchor="middle" font-size="17">rear mic by</text>
+      <text x="177" y="402" fill="#4a5570" text-anchor="middle" font-size="17">the back camera</text>
+      <rect x="331" y="110" width="255" height="330" rx="16" fill="#ffffff" stroke="#b9c3d6" stroke-width="2"/>
+      <circle cx="458" cy="180" r="40" fill="#d4e2ff"/><circle cx="458" cy="172" r="12" fill="#0b5cff"/><path d="M434 204 q24 -26 48 0 z" fill="#0b5cff"/>
+      <text x="458" y="262" fill="#1a2233" text-anchor="middle" font-weight="700">Front camera video</text>
+      <text x="458" y="296" fill="#4a5570" text-anchor="middle" font-size="17">Tap the switch button</text>
+      <text x="458" y="350" fill="#0b5cff" text-anchor="middle" font-size="17" font-weight="700">Checks:</text>
+      <text x="458" y="378" fill="#4a5570" text-anchor="middle" font-size="17">mics on the edge</text>
+      <text x="458" y="402" fill="#4a5570" text-anchor="middle" font-size="17">near the front camera</text>
+      <rect x="612" y="110" width="255" height="330" rx="16" fill="#ffffff" stroke="#b9c3d6" stroke-width="2"/>
+      <circle cx="739" cy="180" r="40" fill="#d4e2ff"/><circle cx="739" cy="180" r="18" fill="#ff453a"/>
+      <text x="739" y="262" fill="#1a2233" text-anchor="middle" font-weight="700">Voice Memos</text>
+      <text x="739" y="296" fill="#4a5570" text-anchor="middle" font-size="17">Record, stop, play</text>
+      <text x="739" y="350" fill="#0b5cff" text-anchor="middle" font-size="17" font-weight="700">Checks:</text>
+      <text x="739" y="378" fill="#4a5570" text-anchor="middle" font-size="17">the main mic used</text>
+      <text x="739" y="402" fill="#4a5570" text-anchor="middle" font-size="17">for calls</text>
+      <rect x="893" y="110" width="255" height="330" rx="16" fill="#ffffff" stroke="#b9c3d6" stroke-width="2"/>
+      <circle cx="1020" cy="180" r="40" fill="#d4e2ff"/><g fill="#2ea043"><rect x="996" y="182" width="8" height="14" rx="3"/><rect x="1008" y="172" width="8" height="24" rx="3"/><rect x="1020" y="162" width="8" height="34" rx="3"/><rect x="1032" y="176" width="8" height="20" rx="3"/></g>
+      <text x="1020" y="262" fill="#1a2233" text-anchor="middle" font-weight="700">Online mic test</text>
+      <text x="1020" y="296" fill="#4a5570" text-anchor="middle" font-size="17">Safari &gt; Allow mic</text>
+      <text x="1020" y="350" fill="#0b5cff" text-anchor="middle" font-size="17" font-weight="700">Checks:</text>
+      <text x="1020" y="378" fill="#4a5570" text-anchor="middle" font-size="17">live level and</text>
+      <text x="1020" y="402" fill="#4a5570" text-anchor="middle" font-size="17">browser permission</text>
+    </g>
+    <rect x="50" y="476" width="1098" height="90" rx="14" fill="#ffffff" stroke="#2ea043" stroke-width="2"/>
+    <text x="80" y="512" fill="#2ea043" font-size="18" font-weight="700">All clear:</text>
+    <text x="180" y="512" fill="#4a5570" font-size="18">the mics work. Look at the app, Bluetooth or call settings.</text>
+    <text x="80" y="546" fill="#d1242f" font-size="18" font-weight="700">One silent:</text>
+    <text x="190" y="546" fill="#4a5570" font-size="18">that mic is blocked. Remove the case, clean the hole, test again.</text>
+  </g>
+</svg>

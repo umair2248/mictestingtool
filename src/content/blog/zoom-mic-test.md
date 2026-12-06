@@ -166,7 +166,7 @@ The Zoom phone app has no **Test Mic** button. Use the test meeting instead.
 2. Allow the microphone and camera when Zoom asks.
 3. Tap **Join Audio**, then **Wi-Fi or Cellular Data**, and speak. The mic icon fills with green when Zoom hears you.
 
-If Zoom never asked for permission, turn it on yourself. On iPhone and iPad, open **Settings > Apps > Zoom** and turn on **Microphone** and **Camera**. On Android, open **Settings > Apps > Zoom > Permissions** and allow both. For phone mic problems outside Zoom, see [how to test the microphone on Android](/blog/android-microphone-test) or [iPhone microphone not working](/blog/iphone-microphone-not-working).
+If Zoom never asked for permission, turn it on yourself. On iPhone and iPad, open **Settings > Apps > Zoom** and turn on **Microphone** and **Camera**. To check the iPad mic itself, see our [iPad mic test](/blog/ipad-mic-test). On Android, open **Settings > Apps > Zoom > Permissions** and allow both. For phone mic problems outside Zoom, see [how to test the microphone on Android](/blog/android-microphone-test) or [iPhone microphone not working](/blog/iphone-microphone-not-working).
 
 ## Make your mic sound better on Zoom
 

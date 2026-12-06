@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="t">
+  <title id="t">iPad microphone not working: fix order from case and mic holes, Bluetooth, app permission and Mic Mode, to restart, iPadOS update and Reset All Settings</title>
+  <g font-family="-apple-system, Segoe UI, system-ui, Arial, sans-serif">
+    <rect width="1200" height="560" fill="#0f1729"/>
+    <text x="600" y="66" fill="#ffffff" font-size="30" font-weight="700" text-anchor="middle">iPad microphone not working? Fix it in this order</text>
+    <g font-size="19">
+      <rect x="60" y="110" width="250" height="150" rx="14" fill="#1b2a47" stroke="#4d8dff" stroke-width="2"/>
+      <text x="185" y="150" fill="#9cc0ff" font-size="34" font-weight="700" text-anchor="middle">1</text>
+      <text x="185" y="194" fill="#ffffff" text-anchor="middle" font-weight="700">Remove the case</text>
+      <text x="185" y="222" fill="#d3deee" text-anchor="middle">clean the mic holes</text>
+      <rect x="340" y="110" width="250" height="150" rx="14" fill="#1b2a47" stroke="#4d8dff" stroke-width="2"/>
+      <text x="465" y="150" fill="#9cc0ff" font-size="34" font-weight="700" text-anchor="middle">2</text>
+      <text x="465" y="194" fill="#ffffff" text-anchor="middle" font-weight="700">Turn off Bluetooth</text>
+      <text x="465" y="222" fill="#d3deee" text-anchor="middle">unplug headsets</text>
+      <rect x="620" y="110" width="250" height="150" rx="14" fill="#1b2a47" stroke="#4d8dff" stroke-width="2"/>
+      <text x="745" y="150" fill="#9cc0ff" font-size="34" font-weight="700" text-anchor="middle">3</text>
+      <text x="745" y="194" fill="#ffffff" text-anchor="middle" font-weight="700">Allow the app</text>
+      <text x="745" y="222" fill="#d3deee" text-anchor="middle">microphone access</text>
+      <rect x="900" y="110" width="250" height="150" rx="14" fill="#1b2a47" stroke="#4d8dff" stroke-width="2"/>
+      <text x="1025" y="150" fill="#9cc0ff" font-size="34" font-weight="700" text-anchor="middle">4</text>
+      <text x="1025" y="194" fill="#ffffff" text-anchor="middle" font-weight="700">Mic Mode</text>
+      <text x="1025" y="222" fill="#d3deee" text-anchor="middle">Standard on calls</text>
+      <rect x="60" y="300" width="250" height="150" rx="14" fill="#1b2233" stroke="#56627f" stroke-width="2"/>
+      <text x="185" y="340" fill="#b8c2de" font-size="34" font-weight="700" text-anchor="middle">5</text>
+      <text x="185" y="384" fill="#ffffff" text-anchor="middle" font-weight="700">Close the app</text>
+      <text x="185" y="412" fill="#d3deee" text-anchor="middle">and restart the iPad</text>
+      <rect x="340" y="300" width="250" height="150" rx="14" fill="#1b2233" stroke="#56627f" stroke-width="2"/>
+      <text x="465" y="340" fill="#b8c2de" font-size="34" font-weight="700" text-anchor="middle">6</text>
+      <text x="465" y="384" fill="#ffffff" text-anchor="middle" font-weight="700">Update iPadOS</text>
+      <text x="465" y="412" fill="#d3deee" text-anchor="middle">and the app</text>
+      <rect x="620" y="300" width="250" height="150" rx="14" fill="#1b2233" stroke="#56627f" stroke-width="2"/>
+      <text x="745" y="340" fill="#b8c2de" font-size="34" font-weight="700" text-anchor="middle">7</text>
+      <text x="745" y="384" fill="#ffffff" text-anchor="middle" font-weight="700">Screen Time</text>
+      <text x="745" y="412" fill="#d3deee" text-anchor="middle">restrictions</text>
+      <rect x="900" y="300" width="250" height="150" rx="14" fill="#1b2233" stroke="#56627f" stroke-width="2"/>
+      <text x="1025" y="340" fill="#b8c2de" font-size="34" font-weight="700" text-anchor="middle">8</text>
+      <text x="1025" y="384" fill="#ffffff" text-anchor="middle" font-weight="700">Reset All Settings</text>
+      <text x="1025" y="412" fill="#d3deee" text-anchor="middle">keeps your data</text>
+    </g>
+    <text x="600" y="510" fill="#9cc0ff" font-size="19" text-anchor="middle">Run the iPad mic test again after each step. Most problems end in steps 1 to 3.</text>
+  </g>
+</svg>

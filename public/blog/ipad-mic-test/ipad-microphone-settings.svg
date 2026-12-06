@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="t">
+  <title id="t">iPad microphone settings: Settings, Privacy and Security, Microphone, with switches for apps like Zoom, Safari and Teams</title>
+  <g font-family="-apple-system, Segoe UI, system-ui, Arial, sans-serif">
+    <rect width="1200" height="640" fill="#f2f2f7"/>
+    <rect x="0" y="0" width="340" height="640" fill="#e5e5ea"/>
+    <text x="36" y="70" fill="#1c1c1e" font-size="30" font-weight="700">Settings</text>
+    <text x="36" y="130" fill="#3a3a3c" font-size="20">General</text>
+    <text x="36" y="176" fill="#3a3a3c" font-size="20">Screen Time</text>
+    <rect x="20" y="196" width="300" height="46" rx="10" fill="#0a84ff"/>
+    <text x="36" y="226" fill="#ffffff" font-size="20" font-weight="700">Privacy &amp; Security</text>
+    <text x="36" y="282" fill="#3a3a3c" font-size="20">Apps</text>
+    <text x="400" y="70" fill="#0a84ff" font-size="20">&lt; Privacy &amp; Security</text>
+    <text x="400" y="122" fill="#1c1c1e" font-size="30" font-weight="700">Microphone</text>
+    <rect x="400" y="150" width="740" height="320" rx="14" fill="#ffffff"/>
+    <g font-size="21" fill="#1c1c1e">
+      <text x="430" y="200">Zoom</text>
+      <rect x="1050" y="178" width="64" height="36" rx="18" fill="#34c759"/><circle cx="1096" cy="196" r="15" fill="#ffffff"/>
+      <line x1="430" y1="230" x2="1140" y2="230" stroke="#e5e5ea" stroke-width="2"/>
+      <text x="430" y="280">Safari Websites</text>
+      <rect x="1050" y="258" width="64" height="36" rx="18" fill="#34c759"/><circle cx="1096" cy="276" r="15" fill="#ffffff"/>
+      <line x1="430" y1="310" x2="1140" y2="310" stroke="#e5e5ea" stroke-width="2"/>
+      <text x="430" y="360">Microsoft Teams</text>
+      <rect x="1050" y="338" width="64" height="36" rx="18" fill="#34c759"/><circle cx="1096" cy="356" r="15" fill="#ffffff"/>
+      <line x1="430" y1="390" x2="1140" y2="390" stroke="#e5e5ea" stroke-width="2"/>
+      <text x="430" y="440">Discord</text>
+      <rect x="1050" y="418" width="64" height="36" rx="18" fill="#d1d1d6" stroke="#d1242f" stroke-width="3"/><circle cx="1068" cy="436" r="15" fill="#ffffff"/>
+    </g>
+    <text x="400" y="510" fill="#6e6e73" font-size="17">Apps that have asked for the microphone appear here.</text>
+    <rect x="400" y="540" width="740" height="70" rx="14" fill="#ffffff" stroke="#d1242f" stroke-width="2"/>
+    <text x="430" y="583" fill="#d1242f" font-size="19" font-weight="700">Switch off:</text>
+    <text x="540" y="583" fill="#3a3a3c" font-size="19">that app gets silence. Turn it on and reopen the app.</text>
+  </g>
+</svg>

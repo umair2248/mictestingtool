@@ -129,7 +129,7 @@ If people cannot hear you on calls, voice messages are silent, or one app cannot
 
 1. **Test with a built-in app.** Record a voice memo or a short video. If the recording works, the microphone works and the problem is in one app's permission or settings.
 2. **Check app permissions.**
-   - **iPhone and iPad:** open **Settings > Privacy & Security > Microphone** and turn on access for the app.
+   - **iPhone and iPad:** open **Settings > Privacy & Security > Microphone** and turn on access for the app. On an iPad, our [iPad mic test guide](/blog/ipad-mic-test) covers every check.
    - **Android:** open **Settings > Apps**, choose the app, then **Permissions > Microphone** and select **Allow**. On recent Android versions, also check that the **Microphone access** tile in Quick Settings is turned on.
 3. **Disconnect Bluetooth.** A connected car kit, earbuds or speaker can take over the microphone. Turn Bluetooth off and test again.
 4. **Remove the case and clean the mic holes.** Phones have more than one microphone, usually at the bottom edge and near the top or rear camera. Lint or a tight case can block them.

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="t">
+  <title id="t">iPad mic test: iPad recording a video with a moving voice waveform and a check mark showing the microphone works</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#0f2140"/></linearGradient>
+    <radialGradient id="glow" cx="0.75" cy="0.5" r="0.5"><stop offset="0" stop-color="#4d8dff" stop-opacity="0.25"/><stop offset="1" stop-color="#4d8dff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g font-family="-apple-system, Segoe UI, system-ui, Arial, sans-serif">
+    <rect width="1200" height="630" fill="url(#bg)"/>
+    <rect width="1200" height="630" fill="url(#glow)"/>
+    <text x="72" y="118" fill="#9cc0ff" font-size="26" font-weight="600" letter-spacing="3">IPAD MIC TEST</text>
+    <text x="72" y="196" fill="#ffffff" font-size="56" font-weight="700">How to Test the</text>
+    <text x="72" y="264" fill="#ffffff" font-size="56" font-weight="700">Microphone on</text>
+    <text x="72" y="332" fill="#ffffff" font-size="56" font-weight="700">Your iPad</text>
+    <text x="72" y="404" fill="#d3deee" font-size="24">Camera · Voice Memos · Browser test</text>
+    <text x="72" y="442" fill="#d3deee" font-size="24">Plus 8 fixes when the iPad mic isn't working</text>
+    <rect x="72" y="496" width="300" height="60" rx="30" fill="#4d8dff"/>
+    <text x="222" y="535" fill="#0b1020" font-size="24" font-weight="700" text-anchor="middle">mictestingtool.com</text>
+    <rect x="660" y="110" width="480" height="400" rx="34" fill="#11151f" stroke="#56627f" stroke-width="4"/>
+    <rect x="684" y="134" width="432" height="352" rx="14" fill="#1b2233"/>
+    <circle cx="900" cy="122" r="4" fill="#56627f"/>
+    <text x="900" y="182" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle">Recording · 0:05</text>
+    <circle cx="900" cy="226" r="10" fill="#ff453a"/>
+    <g fill="#2ec27e">
+      <rect x="740" y="330" width="14" height="40" rx="7"/><rect x="766" y="300" width="14" height="100" rx="7"/><rect x="792" y="280" width="14" height="140" rx="7"/><rect x="818" y="310" width="14" height="80" rx="7"/><rect x="844" y="270" width="14" height="160" rx="7"/><rect x="870" y="295" width="14" height="110" rx="7"/><rect x="896" y="285" width="14" height="130" rx="7"/><rect x="922" y="315" width="14" height="70" rx="7"/><rect x="948" y="290" width="14" height="120" rx="7"/><rect x="974" y="305" width="14" height="90" rx="7"/><rect x="1000" y="325" width="14" height="50" rx="7"/><rect x="1026" y="335" width="14" height="30" rx="7"/>
+    </g>
+    <text x="900" y="462" fill="#b8c2de" font-size="18" text-anchor="middle">Play it back: clear voice = mic works</text>
+    <circle cx="1110" cy="110" r="38" fill="#2ec27e"/><path d="M1092 110 l12 12 l24 -26" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
