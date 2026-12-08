@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="t">
+  <title id="t">Blue Yeti mic test: USB desktop microphone on a stand with a live level meter and a check mark showing the mic works</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#0f2140"/></linearGradient>
+    <radialGradient id="glow" cx="0.75" cy="0.5" r="0.5"><stop offset="0" stop-color="#4d8dff" stop-opacity="0.25"/><stop offset="1" stop-color="#4d8dff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5b6478"/><stop offset="0.5" stop-color="#9aa3b8"/><stop offset="1" stop-color="#5b6478"/></linearGradient>
+    <pattern id="grille" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="2" fill="#2a3142"/></pattern>
+  </defs>
+  <g font-family="-apple-system, Segoe UI, system-ui, Arial, sans-serif">
+    <rect width="1200" height="630" fill="url(#bg)"/>
+    <rect width="1200" height="630" fill="url(#glow)"/>
+    <text x="72" y="118" fill="#9cc0ff" font-size="26" font-weight="600" letter-spacing="3">BLUE YETI MIC TEST</text>
+    <text x="72" y="196" fill="#ffffff" font-size="56" font-weight="700">How to Test Your</text>
+    <text x="72" y="264" fill="#ffffff" font-size="56" font-weight="700">Blue Yeti and Fix</text>
+    <text x="72" y="332" fill="#ffffff" font-size="56" font-weight="700">Common Problems</text>
+    <text x="72" y="404" fill="#d3deee" font-size="24">Mute light · Gain · Pattern · Input device</text>
+    <text x="72" y="442" fill="#d3deee" font-size="24">Yeti, Yeti Nano and Yeti X</text>
+    <rect x="72" y="496" width="300" height="60" rx="30" fill="#4d8dff"/>
+    <text x="222" y="535" fill="#0b1020" font-size="24" font-weight="700" text-anchor="middle">mictestingtool.com</text>
+    <!-- generic side-address USB mic on stand -->
+    <path d="M760 160 v300" stroke="#56627f" stroke-width="12" stroke-linecap="round" fill="none"/>
+    <path d="M900 160 v300" stroke="#56627f" stroke-width="12" stroke-linecap="round" fill="none"/>
+    <rect x="770" y="110" width="120" height="290" rx="58" fill="url(#body)"/>
+    <rect x="784" y="122" width="92" height="140" rx="46" fill="url(#grille)" opacity="0.9"/>
+    <circle cx="830" cy="300" r="13" fill="#ff453a"/>
+    <circle cx="830" cy="352" r="16" fill="#2a3142" stroke="#c7cedd" stroke-width="3"/>
+    <rect x="700" y="470" width="260" height="34" rx="17" fill="#56627f"/>
+    <path d="M830 400 v70" stroke="#56627f" stroke-width="22"/>
+    <!-- level meter -->
+    <rect x="990" y="150" width="140" height="330" rx="18" fill="#1b2233" stroke="#56627f" stroke-width="3"/>
+    <g>
+      <rect x="1020" y="440" width="80" height="22" rx="6" fill="#2ec27e"/>
+      <rect x="1020" y="410" width="80" height="22" rx="6" fill="#2ec27e"/>
+      <rect x="1020" y="380" width="80" height="22" rx="6" fill="#2ec27e"/>
+      <rect x="1020" y="350" width="80" height="22" rx="6" fill="#2ec27e"/>
+      <rect x="1020" y="320" width="80" height="22" rx="6" fill="#2ec27e"/>
+      <rect x="1020" y="290" width="80" height="22" rx="6" fill="#f5c542"/>
+      <rect x="1020" y="260" width="80" height="22" rx="6" fill="#2a3142"/>
+      <rect x="1020" y="230" width="80" height="22" rx="6" fill="#2a3142"/>
+      <rect x="1020" y="200" width="80" height="22" rx="6" fill="#2a3142"/>
+    </g>
+    <text x="1060" y="184" fill="#b8c2de" font-size="18" text-anchor="middle">Level</text>
+    <circle cx="1120" cy="130" r="38" fill="#2ec27e"/><path d="M1102 130 l12 12 l24 -26" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="830" y="560" fill="#b8c2de" font-size="18" text-anchor="middle">Talk into the front, not the top</text>
+  </g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="t">
+  <title id="t">Blue Yeti controls: mute button and headphone volume on the front, gain and pattern knobs on the back, USB and headphone ports on the bottom</title>
+  <defs>
+    <pattern id="grille" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="2" fill="#2a3142"/></pattern>
+  </defs>
+  <g font-family="-apple-system, Segoe UI, system-ui, Arial, sans-serif">
+    <rect width="1200" height="560" fill="#0f1729"/>
+    <text x="600" y="62" fill="#ffffff" font-size="30" font-weight="700" text-anchor="middle">Blue Yeti controls: what each one does</text>
+    <!-- FRONT -->
+    <text x="300" y="112" fill="#9cc0ff" font-size="22" font-weight="700" text-anchor="middle">FRONT (talk into this side)</text>
+    <rect x="245" y="135" width="110" height="270" rx="54" fill="#7d879c"/>
+    <rect x="258" y="147" width="84" height="125" rx="42" fill="url(#grille)"/>
+    <circle cx="300" cy="305" r="13" fill="#ff453a"/>
+    <circle cx="300" cy="355" r="16" fill="#2a3142" stroke="#c7cedd" stroke-width="3"/>
+    <rect x="285" y="405" width="30" height="40" fill="#56627f"/>
+    <rect x="200" y="445" width="200" height="26" rx="13" fill="#56627f"/>
+    <g font-size="18">
+      <path d="M313 305 H420" stroke="#ff8a80" stroke-width="2"/>
+      <text x="428" y="300" fill="#ffffff" font-weight="700">Mute button</text>
+      <text x="428" y="324" fill="#d3deee">solid red = live · flashing = muted</text>
+      <path d="M316 355 H420" stroke="#9cc0ff" stroke-width="2"/>
+      <text x="428" y="352" fill="#ffffff" font-weight="700">Headphone volume</text>
+      <text x="428" y="376" fill="#d3deee">not your mic level</text>
+      <text x="300" y="505" fill="#d3deee" text-anchor="middle">Bottom: USB port + 3.5 mm headphone jack</text>
+    </g>
+    <!-- BACK -->
+    <text x="820" y="112" fill="#9cc0ff" font-size="22" font-weight="700" text-anchor="middle">BACK</text>
+    <rect x="765" y="135" width="110" height="270" rx="54" fill="#5b6478"/>
+    <circle cx="820" cy="215" r="18" fill="#2a3142" stroke="#c7cedd" stroke-width="3"/>
+    <circle cx="820" cy="315" r="18" fill="#2a3142" stroke="#c7cedd" stroke-width="3"/>
+    <rect x="805" y="405" width="30" height="40" fill="#56627f"/>
+    <rect x="720" y="445" width="200" height="26" rx="13" fill="#56627f"/>
+    <g font-size="18">
+      <path d="M838 215 H920" stroke="#2ec27e" stroke-width="2"/>
+      <text x="928" y="210" fill="#ffffff" font-weight="700">Gain</text>
+      <text x="928" y="234" fill="#d3deee">mic sensitivity · start mid</text>
+      <path d="M838 315 H920" stroke="#f5c542" stroke-width="2"/>
+      <text x="928" y="310" fill="#ffffff" font-weight="700">Pattern</text>
+      <text x="928" y="334" fill="#d3deee">cardioid for one voice</text>
+    </g>
+    <text x="600" y="540" fill="#9cc0ff" font-size="19" text-anchor="middle">Yeti Nano: gain and pattern are set in Logitech G HUB. Yeti X: one smart knob for gain and mute.</text>
+  </g>
+</svg>

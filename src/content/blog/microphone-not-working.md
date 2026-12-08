@@ -215,4 +215,4 @@ Yes. Updates can reset privacy switches, change the default input or replace the
 
 ## Test your microphone again
 
-After each fix, [test your microphone](/#microphone-test) to confirm that it records clearly. Getting ready for a video call? Check your camera and microphone together with the [webcam and mic test](/webcam-test), and make sure you can hear others with the [speaker and headphone test](/speaker-test). For more help, read [how to test your microphone](/blog/how-to-test-your-microphone) or [contact support](/contact).
+After each fix, [test your microphone](/#microphone-test) to confirm that it records clearly. Getting ready for a video call? Check your camera and microphone together with the [webcam and mic test](/webcam-test), and make sure you can hear others with the [speaker and headphone test](/speaker-test). Using a USB desk mic? See the [Blue Yeti mic test and fixes](/blog/blue-yeti-mic-test). For more help, read [how to test your microphone](/blog/how-to-test-your-microphone) or [contact support](/contact).

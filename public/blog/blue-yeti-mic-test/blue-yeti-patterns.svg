@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="t">
+  <title id="t">Blue Yeti polar patterns: cardioid for one voice, stereo for music, omnidirectional for a room, bidirectional for two people facing each other</title>
+  <g font-family="-apple-system, Segoe UI, system-ui, Arial, sans-serif">
+    <rect width="1200" height="480" fill="#0f1729"/>
+    <text x="600" y="62" fill="#ffffff" font-size="30" font-weight="700" text-anchor="middle">Blue Yeti patterns: which one to use</text>
+    <g font-size="19">
+      <rect x="40" y="100" width="260" height="320" rx="16" fill="#1b2a47" stroke="#2ec27e" stroke-width="3"/>
+      <path d="M170 290 C 125 325 70 270 85 210 C 100 150 240 150 255 210 C 270 270 215 325 170 290 Z" fill="#2ec27e" fill-opacity="0.25" stroke="#2ec27e" stroke-width="3"/>
+      <circle cx="170" cy="250" r="9" fill="#ffffff"/>
+      <text x="170" y="350" fill="#ffffff" font-weight="700" text-anchor="middle">Cardioid</text>
+      <text x="170" y="378" fill="#d3deee" text-anchor="middle">one voice, front only</text>
+      <text x="170" y="404" fill="#2ec27e" font-weight="700" text-anchor="middle">Best for calls and streams</text>
+
+      <rect x="330" y="100" width="260" height="320" rx="16" fill="#1b2233" stroke="#56627f" stroke-width="2"/>
+      <ellipse cx="420" cy="235" rx="55" ry="70" fill="#4d8dff" fill-opacity="0.2" stroke="#4d8dff" stroke-width="3"/>
+      <ellipse cx="500" cy="235" rx="55" ry="70" fill="#4d8dff" fill-opacity="0.2" stroke="#4d8dff" stroke-width="3"/>
+      <circle cx="460" cy="250" r="9" fill="#ffffff"/>
+      <text x="460" y="350" fill="#ffffff" font-weight="700" text-anchor="middle">Stereo</text>
+      <text x="460" y="378" fill="#d3deee" text-anchor="middle">left and right</text>
+      <text x="460" y="404" fill="#d3deee" text-anchor="middle">music, ASMR</text>
+
+      <rect x="620" y="100" width="260" height="320" rx="16" fill="#1b2233" stroke="#56627f" stroke-width="2"/>
+      <circle cx="750" cy="240" r="85" fill="#4d8dff" fill-opacity="0.2" stroke="#4d8dff" stroke-width="3"/>
+      <circle cx="750" cy="240" r="9" fill="#ffffff"/>
+      <text x="750" y="350" fill="#ffffff" font-weight="700" text-anchor="middle">Omnidirectional</text>
+      <text x="750" y="378" fill="#d3deee" text-anchor="middle">every direction</text>
+      <text x="750" y="404" fill="#d3deee" text-anchor="middle">group around a table</text>
+
+      <rect x="910" y="100" width="260" height="320" rx="16" fill="#1b2233" stroke="#56627f" stroke-width="2"/>
+      <circle cx="1040" cy="190" r="48" fill="#4d8dff" fill-opacity="0.2" stroke="#4d8dff" stroke-width="3"/>
+      <circle cx="1040" cy="286" r="48" fill="#4d8dff" fill-opacity="0.2" stroke="#4d8dff" stroke-width="3"/>
+      <circle cx="1040" cy="238" r="9" fill="#ffffff"/>
+      <text x="1040" y="350" fill="#ffffff" font-weight="700" text-anchor="middle">Bidirectional</text>
+      <text x="1040" y="378" fill="#d3deee" text-anchor="middle">front and back</text>
+      <text x="1040" y="404" fill="#d3deee" text-anchor="middle">two-person interview</text>
+    </g>
+  </g>
+</svg>

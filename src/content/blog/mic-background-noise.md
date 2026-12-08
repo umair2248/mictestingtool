@@ -172,4 +172,4 @@ That's echo. Your mic hears what your speakers play. Use headphones and keep **E
 
 ## Check the rest of your setup
 
-Once the mic is quiet, check that you can hear others clearly with the [speaker and headphone test](/speaker-test). For a full walk-through on any device, see [how to test your microphone](/blog/how-to-test-your-microphone).
+Once the mic is quiet, check that you can hear others clearly with the [speaker and headphone test](/speaker-test). Using a Blue Yeti? Our [Blue Yeti mic test](/blog/blue-yeti-mic-test) covers the best pattern and gain for one voice. For a full walk-through on any device, see [how to test your microphone](/blog/how-to-test-your-microphone).
